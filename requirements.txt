@@ -1,0 +1,6 @@
+faster-whisper
+tkinterdnd2
+pyinstaller
+transformers
+torch
+soundfile

@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# PyInstaller / Build
+build/
+dist/
+# *.spec (Manual configuration included for multi-engine support)
+
+# Application Specific
+ffmpeg/
+*.zip
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.srt
+*.txt
+!requirements.txt
+!エンジンとモデルの比較.md
+!README.md
