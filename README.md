@@ -76,5 +76,13 @@ Windowsユーザー向けに、ビルドとパッケージングを自動で行�
 
 ## ライセンス
 
-このプロジェクトは **MIT License** の下で公開されています。詳細は [LICENSE](LICENSE) ファイルをご確認ください。
-音声認識エンジン（Whisper/Moonshine）のライセンスは各提供元に従います。
+このプロジェクト自体は **MIT License** の下で公開されています。詳細は [LICENSE](LICENSE) ファイルをご確認ください。
+
+### サードパーティ・ライセンスについて
+使用している音声認識エンジンやライブラリのライセンス詳細は [LICENSES_THIRD_PARTY.md](LICENSES_THIRD_PARTY.md) をご覧ください。
+
+**重要事項:**
+- **faster-whisper**: MIT（商用利用制限なし）
+- **Moonshine (日本語/韓国語)**: **Moonshine AI Community License**
+  - **年商 100万ドル (約1.5億円) 未満** の組織・個人に限り、商用利用を含め無料で使用可能です。
+  - 詳細は [LICENSES_THIRD_PARTY.md](LICENSES_THIRD_PARTY.md) 内の Moonshine 項をご確認ください。
